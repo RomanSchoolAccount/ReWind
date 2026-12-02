@@ -1,18 +1,15 @@
 import 'package:flutter/material.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
-import 'dart:convert';
-import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
-import 'package:http/http.dart' as http;
 
-void main() async {
+Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await Supabase.initialize(
-    url: 'https://supabase.co',
-    anonKey: 'sb_publishable_88lA8L6s-lP5_swNh40jCg_6n0vr53q',
+    url: 'https://crquiefsxacingrlvoao.supabase.co',
+    publishableKey: 'sb_publishable_881A8L6s-lP5_swNh40jCg_6n0vr53q',
   );
   runApp(const MyApp());
 }
+
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
